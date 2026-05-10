@@ -86,3 +86,4 @@ pnpm dev
 - Enable centralized logging + alerting for `failed` post logs.
 - Add queue layer (e.g. Pub/Sub or SQS) if webhook throughput grows.
 - Use dead-letter queue for failed Facebook publish retries.
+# autopost
